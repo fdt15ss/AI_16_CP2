@@ -242,8 +242,8 @@ psutil==5.9.4
 ptyprocess
 pure-eval==0.2.2
 py
-pyasn1
-pyasn1-modules==0.2.8
+pyasn1>=0.6.4
+pyasn1-modules==0.4.2
 pycodestyle
 pycosat==0.6.3
 pycparser

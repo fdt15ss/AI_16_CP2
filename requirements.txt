@@ -55,8 +55,8 @@ pandas=2.0.1=pypi_0
 pillow=9.5.0=pypi_0
 pip=23.3.2=pyhd8ed1ab_0
 protobuf=3.20.3=pypi_0
-pyasn1=0.5.0=pypi_0
-pyasn1-modules=0.3.0=pypi_0
+pyasn1=0.6.4=pypi_0
+pyasn1-modules=0.4.2=pypi_0
 pycparser=2.21=pypi_0
 pyparsing=3.0.9=pypi_0
 pysocks=1.7.1=pypi_0
