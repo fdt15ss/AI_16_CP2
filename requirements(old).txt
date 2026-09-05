@@ -369,7 +369,7 @@ toolz
 torch==2.0.0
 torchmetrics==0.11.4
 torchvision==0.15.1
-tornado==6.2
+tornado>=6.5.8
 tqdm
 traitlets==5.9.0
 transformers==4.26.0
