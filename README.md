@@ -85,4 +85,20 @@
 
     ```
 
-- requirements.txt는 conda 환경 기준입니다. conda로 환경 설정하고 설치 이후 사용하는 것이 무난합니다.
+- 실행 환경은 **Python 3.11** 기준입니다. (검증: Python 3.11.16 / win-64)
+
+    conda로 인터프리터만 만들고, 패키지는 pip으로 설치합니다.
+
+    ```bash
+    conda create --name <env> python=3.11
+    conda activate <env>
+    pip install -r requirements.txt
+    ```
+
+    - `tensorflow`/`keras`는 2.15 계열에 고정되어 있습니다. `models/basemodels/ArcFace.py`가
+      `tensorflow.python.keras.engine` 경로를 쓰는데 tensorflow 2.16+/keras 3에서는 이 경로가
+      제거되므로, 올리려면 코드 수정이 함께 필요합니다.
+    - `dlib`은 선택적 백엔드입니다. `DlibResNet` 사용 시에만 필요하며 PyPI에 휠이 없어
+      별도 빌드가 필요하므로 requirements.txt에 포함하지 않았습니다.
+    - `requirements(old).txt`와 `requirements-conda.txt`는 Python 3.9 시절의 conda 환경
+      덤프로, 현재 환경과 맞지 않는 참고용 기록입니다.
