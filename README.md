@@ -100,5 +100,5 @@
       제거되므로, 올리려면 코드 수정이 함께 필요합니다.
     - `dlib`은 선택적 백엔드입니다. `DlibResNet` 사용 시에만 필요하며 PyPI에 휠이 없어
       별도 빌드가 필요하므로 requirements.txt에 포함하지 않았습니다.
-    - `requirements(old).txt`와 `requirements-conda.txt`는 Python 3.9 시절의 conda 환경
-      덤프로, 현재 환경과 맞지 않는 참고용 기록입니다.
+    - 예전 Python 3.9 conda 환경 덤프(`requirements(old).txt`, `requirements-conda.txt`)는
+      보안 취약 패키지가 다수 포함되어 삭제했습니다. 필요하면 git 기록에서 확인할 수 있습니다.
